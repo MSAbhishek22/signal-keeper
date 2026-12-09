@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signal Keeper — a 3D light puzzle</title><link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}</script></head>
+<body>
+<div class="bg"></div>
+<header><div class="brand"><span class="mark"></span><div><h1>SIGNAL KEEPER</h1><p>Turn the mirrors. Wake every crystal.</p></div></div>
+<div class="hud"><div><label>Level</label><strong id="levelName">—</strong></div><div><label>Crystals</label><strong id="crystals">0/0</strong></div><div><label>Moves</label><strong id="moves">0</strong></div><div><label>Time</label><strong id="time">0:00</strong></div><div><label>Score</label><strong id="score">0</strong></div></div></header>
+<main><section class="stage"><canvas id="scene" aria-label="3D mirror puzzle board"></canvas>
+<div id="banner" class="banner"><p class="eyebrow">A small game about keeping the light alive</p><h2 id="bannerTitle">The signal is waiting.</h2><p id="bannerText">Click a mirror to rotate it. Guide one beam through every crystal.</p><button id="startBtn">Begin keeping</button></div>
+<div id="toast" role="status"></div></section>
+<aside><p class="eyebrow">How to play</p><h2>One beam.<br>Every crystal.</h2><p id="tip"></p>
+<ul><li><b>Click mirror</b> rotate</li><li><b>Arrow keys + Space</b> select &amp; rotate</li><li><b>Drag board</b> look around</li><li><b>R</b> reset · <b>H</b> hint</li></ul>
+<div class="actions"><button id="hintBtn">Hint</button><button id="resetBtn">Reset</button><button id="soundBtn">Sound on</button></div>
+<p class="eyebrow levels-label">Levels</p><div id="levels" class="levels"></div>
+<p class="foot">Original game made for OpenGame Game Jam #1. Sound is generated live — no audio files.</p></aside></main>
+<script src="logic.js"></script><script type="module" src="game.js"></script></body></html>
